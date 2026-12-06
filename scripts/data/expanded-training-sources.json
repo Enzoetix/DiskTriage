@@ -1,0 +1,392 @@
+[
+  {
+    "file": "ntfs-gen2.E01",
+    "url": "https://digitalcorpora.s3.amazonaws.com/corpora/drives/nps-2009-ntfs1/ntfs1-gen2.E01",
+    "sha256": "2badead91bef56c80155d7731671ad1d93c08f32cd4ce17566fdf02d5769feea",
+    "bytes": 36083007
+  },
+  {
+    "file": "ntfs-narrative.txt",
+    "url": "https://digitalcorpora.s3.amazonaws.com/corpora/drives/nps-2009-ntfs1/narrative.txt",
+    "sha256": "97c52467f98aff6002595d21d46534cf1205ed7b497b69014cb5973695458241",
+    "bytes": 665
+  },
+  {
+    "file": "canon-gen6.E01",
+    "url": "https://digitalcorpora.s3.amazonaws.com/corpora/drives/nps-2009-canon2/nps-2009-canon2-gen6.E01",
+    "sha256": "10483722d84e0cefcb693b11dea2d32dbd3ad2f06f8c9656688c8c730fe41579",
+    "bytes": 31144390
+  },
+  {
+    "file": "canon-files.zip",
+    "url": "https://digitalcorpora.s3.amazonaws.com/corpora/drives/nps-2009-canon2/files-gen6.zip",
+    "sha256": "f6fe5113032ba1600c4331cc0defda4e5f9f10384baa1cac0deedce7f9c1e86a",
+    "bytes": 28930148
+  },
+  {
+    "file": "canon-narrative.txt",
+    "url": "https://digitalcorpora.s3.amazonaws.com/corpora/drives/nps-2009-canon2/narrative.txt",
+    "sha256": "10613f6139d28f06d897fd9d19b2c3c679a1b28848c88f4877542f4c141fed84",
+    "bytes": 2614
+  },
+  {
+    "file": "python-3.13.5-embed-amd64.zip",
+    "url": "https://www.python.org/ftp/python/3.13.5/python-3.13.5-embed-amd64.zip",
+    "sha256": "7d2650fd9d1b9d002d4a315d5f354247fd6a44f30517c7ef577b08f57a0fb6d9",
+    "bytes": 10903542
+  },
+  {
+    "file": "python-license.txt",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.13.5/LICENSE",
+    "sha256": "78b12c3a81360b357002334f0e70ea0e92eebf7a9b358805c03c48484945f3bb",
+    "bytes": 13809
+  },
+  {
+    "file": "pngsuite-README.txt",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/README",
+    "sha256": "0b8b3ace979daa00b182a3972e82523ec4701635add93a959422b9013c125439",
+    "bytes": 3773
+  },
+  {
+    "file": "coreinfo.zip",
+    "url": "https://download.sysinternals.com/files/Coreinfo.zip",
+    "sha256": "da7d48956d66cfc2ac3766c30e7f46209cdc5824eb25b1bbd4cb10f124b2d7a4",
+    "bytes": 3182276
+  },
+  {
+    "file": "sqlite-tools.zip",
+    "url": "https://sqlite.org/2026/sqlite-tools-win-x64-3540100.zip",
+    "sha256": "fb20997ade5583a5fbf1e36db7bc3c82c9416b3f314f16961e1572aa4e49487d",
+    "bytes": 6984432
+  },
+  {
+    "file": "pngsuite/basn0g01.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn0g01.png",
+    "sha256": "c23c1848002082e128f533dc3c24a49fc57329293cc1468cc9dc36339b1abcac",
+    "bytes": 164
+  },
+  {
+    "file": "pngsuite/basn0g02.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn0g02.png",
+    "sha256": "833dd137ab757d1aaa138148d82f3ee8109efb423a80918f47c7889b56fd8e83",
+    "bytes": 104
+  },
+  {
+    "file": "pngsuite/basn0g04.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn0g04.png",
+    "sha256": "4e0cc6742bb06cfa379323266f699a54dc483bf735288e68527d94b4f97c1f30",
+    "bytes": 145
+  },
+  {
+    "file": "pngsuite/basn0g08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn0g08.png",
+    "sha256": "85b19fcda452d6cbf02f570c353cfa9e47c29237f2fc8f0114deb6cd0b23f97a",
+    "bytes": 138
+  },
+  {
+    "file": "pngsuite/basn0g16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn0g16.png",
+    "sha256": "f26eb27e99300829c42c0832acd26fa499e0f317cb4d6f165e6663024b16bf6c",
+    "bytes": 167
+  },
+  {
+    "file": "pngsuite/basn2c08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn2c08.png",
+    "sha256": "ecea1ef4a001a999ce9b82d18abf47401eb92998708b306b6c9a8ac3a6a9a2c8",
+    "bytes": 145
+  },
+  {
+    "file": "pngsuite/basn2c16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn2c16.png",
+    "sha256": "71179d2905aadb86adc25de7f737869b52e80e154c5335f5e6b614942515b2d4",
+    "bytes": 302
+  },
+  {
+    "file": "pngsuite/basn3p01.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn3p01.png",
+    "sha256": "d3831ba7c495e0fb20ebf03bd7cf02766c1dc5f1a09dd1f3336e536ac9f1cd42",
+    "bytes": 112
+  },
+  {
+    "file": "pngsuite/basn3p02.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn3p02.png",
+    "sha256": "784508d49be8187c6e0126f942cce65202616384f7d0a3a112d8ce01c6c8a413",
+    "bytes": 146
+  },
+  {
+    "file": "pngsuite/basn3p04.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn3p04.png",
+    "sha256": "96e34367290e1776aa4b5971272d6df136cf530baced82c63569b56adc021b16",
+    "bytes": 216
+  },
+  {
+    "file": "pngsuite/basn3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn3p08.png",
+    "sha256": "eca1db90338a8481e4d3f2469befa06d7564534e9323b6a8040ed0cdd281d952",
+    "bytes": 1286
+  },
+  {
+    "file": "pngsuite/basn4a08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn4a08.png",
+    "sha256": "377a67510b4ccc74cdcce14847b02035e75ccab36e9d8e00586c4c24d1ae385a",
+    "bytes": 126
+  },
+  {
+    "file": "pngsuite/basn4a16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn4a16.png",
+    "sha256": "51896523625b1ffea7464e954e13cfff1c596c8e2c46925270dc408315e7fe71",
+    "bytes": 2206
+  },
+  {
+    "file": "pngsuite/basn6a08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn6a08.png",
+    "sha256": "756a03364c02e3c9f85d6f4029eb3cef2488c081dc537d46e102bebcb9e02732",
+    "bytes": 184
+  },
+  {
+    "file": "pngsuite/basn6a16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/basn6a16.png",
+    "sha256": "569040d3237a5552935a44b8bbe165cf02afe0d71caf30fba81955922ac9373f",
+    "bytes": 3435
+  },
+  {
+    "file": "pngsuite/ftbbn0g01.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftbbn0g01.png",
+    "sha256": "401b527775e56254434ba0acbdf25111823b2c8812665665e36b420f4532831f",
+    "bytes": 176
+  },
+  {
+    "file": "pngsuite/ftbbn0g02.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftbbn0g02.png",
+    "sha256": "7f75074fb427b8b2342b504012f272c52e82a27474cf65c2f6b19b05cd67b2e6",
+    "bytes": 197
+  },
+  {
+    "file": "pngsuite/ftbbn0g04.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftbbn0g04.png",
+    "sha256": "c5e7eeaffa677bfac002ee968a0423e0fea3be7701d39ccd6a015df1d2d85e40",
+    "bytes": 429
+  },
+  {
+    "file": "pngsuite/ftbbn2c16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftbbn2c16.png",
+    "sha256": "8fcfd031a5b716201854fdab25691feed6cd3ed7b713a51b94e1f43fc63fe0c1",
+    "bytes": 2041
+  },
+  {
+    "file": "pngsuite/ftbbn3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftbbn3p08.png",
+    "sha256": "8eb43a6020fda8ed7c8c9b88b974ef794ee8452db29212ae7e5c11003bfd76a3",
+    "bytes": 1499
+  },
+  {
+    "file": "pngsuite/ftbgn2c16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftbgn2c16.png",
+    "sha256": "49711ee271f96099521b83b75d58ed2f76d42ed46cb3c06656fde2cad697cf59",
+    "bytes": 2041
+  },
+  {
+    "file": "pngsuite/ftbgn3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftbgn3p08.png",
+    "sha256": "6f798628935a021fe446dce3d62861d1f7369aaf01bad10daa4917c5abccad7d",
+    "bytes": 1499
+  },
+  {
+    "file": "pngsuite/ftbrn2c08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftbrn2c08.png",
+    "sha256": "8223d8b0c5f84b149f0c1f0e1f658346e07fcbd03ffc02b2e9eeea1481eb19bf",
+    "bytes": 1633
+  },
+  {
+    "file": "pngsuite/ftbwn0g16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftbwn0g16.png",
+    "sha256": "01e86f108b244bdee4d72e384aced8a62369965ca2993ee6ef88f131c647f7d1",
+    "bytes": 1313
+  },
+  {
+    "file": "pngsuite/ftbwn3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftbwn3p08.png",
+    "sha256": "978b28cec43bd219517083b63661bb30a7b9cdf9fd4476ab4e70844565980d51",
+    "bytes": 1496
+  },
+  {
+    "file": "pngsuite/ftbyn3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftbyn3p08.png",
+    "sha256": "7b4eb64b4bd7eb36417752873ddaca027ce77a07f474b2af569f4eea1e984111",
+    "bytes": 1499
+  },
+  {
+    "file": "pngsuite/ftp0n0g08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftp0n0g08.png",
+    "sha256": "a253e055d8cd94049cd95e9392e7aa60f3d5c922a8f0cccb84762b0c5f547545",
+    "bytes": 719
+  },
+  {
+    "file": "pngsuite/ftp0n2c08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftp0n2c08.png",
+    "sha256": "5dced3fde56b950e61ce86f4ad54458336f66389ce8ca68524d4fd8ec546ff5b",
+    "bytes": 1594
+  },
+  {
+    "file": "pngsuite/ftp0n3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftp0n3p08.png",
+    "sha256": "da40ddb18bd45db32ed03dc89e2250b096d808efe975a88477e4f5a91a4677c9",
+    "bytes": 1476
+  },
+  {
+    "file": "pngsuite/ftp1n3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ftp1n3p08.png",
+    "sha256": "50bc927fe6cf1816454a7c27f8c743734be8db45e37e5ee3ede540f4e895e6c5",
+    "bytes": 1483
+  },
+  {
+    "file": "pngsuite/ibasn0g08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ibasn0g08.png",
+    "sha256": "75387bec61ea3fe41cd25045378683ed9bcd34a5a02f7dd77da60235b28dac3b",
+    "bytes": 237
+  },
+  {
+    "file": "pngsuite/ibasn0g16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ibasn0g16.png",
+    "sha256": "dbd3442baced21b4a8fedfbb6aff4092c3ca9130c5d08ec89ce7dd8d02166139",
+    "bytes": 274
+  },
+  {
+    "file": "pngsuite/ibasn2c08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ibasn2c08.png",
+    "sha256": "67ac80581c63559889a9f5d5ba8f70ab1e77d304a2e54b916dd23953bf7d3fc7",
+    "bytes": 299
+  },
+  {
+    "file": "pngsuite/ibasn2c16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ibasn2c16.png",
+    "sha256": "7dcf933f1920c4564756596a8b2b7118d0dd4394f95173e32a79c5275e3c9d0e",
+    "bytes": 558
+  },
+  {
+    "file": "pngsuite/ibasn3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ibasn3p08.png",
+    "sha256": "b91d91eeee3efef90bf9a4730422c3e39a07d163afba8567ab870ab91418d1c8",
+    "bytes": 1492
+  },
+  {
+    "file": "pngsuite/ibasn4a08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ibasn4a08.png",
+    "sha256": "cf7543f7077d3fab986e03b73808fe68173a56d20cf1457b50d0e4ef05391694",
+    "bytes": 198
+  },
+  {
+    "file": "pngsuite/ibasn4a16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ibasn4a16.png",
+    "sha256": "11b160d4ec5b43b430f7587bee0f01a6ec5a9087b0f611d90805dff4f9e25b8d",
+    "bytes": 2839
+  },
+  {
+    "file": "pngsuite/ibasn6a08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ibasn6a08.png",
+    "sha256": "30e559de4768346e8f55b340b0f29ca17b259e2da2de614f1fb21d4f747dd396",
+    "bytes": 339
+  },
+  {
+    "file": "pngsuite/ibasn6a16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/ibasn6a16.png",
+    "sha256": "35eea9e75f8a4abb003a5f6c265078ef779856c75f5d68fda26ec55f322f497d",
+    "bytes": 4164
+  },
+  {
+    "file": "pngsuite/iftbbn2c16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/iftbbn2c16.png",
+    "sha256": "733a3f940d41b320ae884ba74339bc94ec8ad5f5a37479ea23b19c1e7b0d0274",
+    "bytes": 2624
+  },
+  {
+    "file": "pngsuite/iftbbn3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/iftbbn3p08.png",
+    "sha256": "4dd0ef44d942aa43fdd57a4a56c794201d27b2f6228008927db0a4f3d469bffb",
+    "bytes": 1507
+  },
+  {
+    "file": "pngsuite/iftbgn2c16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/iftbgn2c16.png",
+    "sha256": "733a3f940d41b320ae884ba74339bc94ec8ad5f5a37479ea23b19c1e7b0d0274",
+    "bytes": 2624
+  },
+  {
+    "file": "pngsuite/iftbgn3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/iftbgn3p08.png",
+    "sha256": "4dd0ef44d942aa43fdd57a4a56c794201d27b2f6228008927db0a4f3d469bffb",
+    "bytes": 1507
+  },
+  {
+    "file": "pngsuite/iftbrn2c08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/iftbrn2c08.png",
+    "sha256": "d98223a9a3084f34609bb5dbf55b5ca156559743240bef3406466775a9950e9d",
+    "bytes": 1624
+  },
+  {
+    "file": "pngsuite/iftbwn0g16.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/iftbwn0g16.png",
+    "sha256": "8367d01b7d0f926f6c89d6e545735a50cd35815ba7c13367ad5b0489069bd735",
+    "bytes": 1448
+  },
+  {
+    "file": "pngsuite/iftbwn3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/iftbwn3p08.png",
+    "sha256": "4dd0ef44d942aa43fdd57a4a56c794201d27b2f6228008927db0a4f3d469bffb",
+    "bytes": 1507
+  },
+  {
+    "file": "pngsuite/iftbyn3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/iftbyn3p08.png",
+    "sha256": "4dd0ef44d942aa43fdd57a4a56c794201d27b2f6228008927db0a4f3d469bffb",
+    "bytes": 1507
+  },
+  {
+    "file": "pngsuite/iftp0n0g08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/iftp0n0g08.png",
+    "sha256": "497c7e4babca68371b11291bdbb4d682e397dc586d0dabad5cd349da76cf2bb7",
+    "bytes": 847
+  },
+  {
+    "file": "pngsuite/iftp0n2c08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/iftp0n2c08.png",
+    "sha256": "da119c4c2c4aa520ae32473d6f789d5f0602ae9f39c033971cdc6a95a29bfbaa",
+    "bytes": 2020
+  },
+  {
+    "file": "pngsuite/iftp0n3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/iftp0n3p08.png",
+    "sha256": "c3d318f544fe2a54bd252bffffd1c4c5f79cb3d0f863b9bd12052d88fbf1bf3b",
+    "bytes": 1495
+  },
+  {
+    "file": "pngsuite/iftp1n3p08.png",
+    "url": "https://raw.githubusercontent.com/pnggroup/libpng/73a6865278d33ebfb4fe957718d2eaf8316c4ec7/contrib/pngsuite/iftp1n3p08.png",
+    "sha256": "4dd0ef44d942aa43fdd57a4a56c794201d27b2f6228008927db0a4f3d469bffb",
+    "bytes": 1507
+  },
+  {
+    "file": "jpeg-tests/testimgari.jpg",
+    "url": "https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/093bc6c4757b3aa07cfed309e2aa03a5e3016a48/testimages/testimgari.jpg",
+    "sha256": "4672c7f08864cd0a8c73a4fa4b66ca32b635d38464551c1ecf06564ae8c89b38",
+    "bytes": 5126
+  },
+  {
+    "file": "jpeg-tests/testimgint.jpg",
+    "url": "https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/093bc6c4757b3aa07cfed309e2aa03a5e3016a48/testimages/testimgint.jpg",
+    "sha256": "491679b8057739b3c8e5bacd1e918efb1691d271cbbd69820ff8d480dcb90963",
+    "bytes": 5756
+  },
+  {
+    "file": "jpeg-tests/testorig.jpg",
+    "url": "https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/093bc6c4757b3aa07cfed309e2aa03a5e3016a48/testimages/testorig.jpg",
+    "sha256": "acc6ec555d41d15b368320edaa3b20958ee6fa97cb6e4a18d1213d5ae8bec73b",
+    "bytes": 5770
+  },
+  {
+    "file": "jpeg-license.txt",
+    "url": "https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/093bc6c4757b3aa07cfed309e2aa03a5e3016a48/LICENSE.md",
+    "sha256": "ba6bceebcba0fdd35488477c2cca8c4632ce82c74dbfbc87d886ce6fc4433579",
+    "bytes": 6077
+  }
+]

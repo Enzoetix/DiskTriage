@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.tools/
+cases/
+demo/
+output/
+models/*.json
+!models/expanded-v3.json
+*.img
+*.dd
+*.raw
+*.E01
+desktop.ini

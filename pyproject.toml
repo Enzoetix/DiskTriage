@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "disktriage"
+version = "1.3.0"
+description = "Read-only disk-image triage with explainable findings"
+requires-python = ">=3.10"
+dependencies = ["Jinja2>=3.1,<4", "Pillow>=10,<13"]
+
+[project.optional-dependencies]
+ml = ["scikit-learn>=1.4,<2"]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+disktriage = "disktriage.cli:main"
+
+[project.gui-scripts]
+disktriage-desktop = "disktriage.desktop:main"
+
+[tool.setuptools.package-data]
+disktriage = ["templates/*.html", "templates/*.js", "assets/*.png", "assets/*.ico"]
+
+[tool.setuptools.packages.find]
+include = ["disktriage*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

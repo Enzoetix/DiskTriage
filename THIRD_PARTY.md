@@ -1,0 +1,17 @@
+# Third-party components and references
+
+DiskTriage's Python package declares Jinja2 and Pillow dependencies. Optional training uses scikit-learn; tests use pytest. Their licenses remain with their upstream distributions.
+
+The Sleuth Kit binaries are downloaded separately into ignored `.tools/` storage. Preserve the license files distributed with that archive. Upstream: [Sleuth Kit releases](https://github.com/sleuthkit/sleuthkit/releases/tag/sleuthkit-4.15.0). The adapter follows the official [fls](https://www.sleuthkit.org/sleuthkit/man/fls.html), [icat](https://www.sleuthkit.org/sleuthkit/man/icat.html), and [mmls](https://www.sleuthkit.org/sleuthkit/man/mmls.html) interfaces.
+
+The optional public benchmark is Brian Carrier's **DFTT NTFS Undelete Test #1 (2004)**, distributed in the official [sleuthkit_test_data repository](https://github.com/sleuthkit/sleuthkit_test_data/tree/abcb05bd7f01313115d213dcd83826989fe93535/from_brian). Its archive contains the author's documentation and GNU GPL license, which the downloader retains. The original image MD5 and recovered-file reference MD5 values come from its `index.html`. The downloaded archive's pinned SHA-256 is recorded in `scripts/fetch_public_demo.py`.
+
+[Digital Corpora disk images](https://digitalcorpora.org/corpora/disk-images/) additionally supplied NPS2009 NTFS1 and Canon2 gen6 images for the expanded training study. Source archives, narratives, checksums and selected extracted controls are retained under `demo/expanded-training`. [NIST CFReDS](https://cfreds.nist.gov/) is a possible future source; it has not been evaluated here.
+
+Fixture creation uses the external `ntfs-3g` tools on Linux/WSL. Analysis does not require those tools. Shell Link parsing follows Microsoft's [MS-SHLLINK specification](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-shllink/).
+
+The desktop demonstration library additionally downloads DFTT #3 (NTFS keyword search), #8 (JPEG search), and #10 (multi-filesystem NTFS autodetection), all authored by Brian Carrier. Sources are pinned in `scripts/download_demo_images.py` to the official Sleuth Kit test-data repository commit. Each archive retains its original GPL license, README, HTML index and reference checksums. The six extracted images are independent public demonstration fixtures, not classifier training labels.
+
+Portable packaging uses PyInstaller. The distributed app folder contains copied Python, Pillow, Jinja2, MarkupSafe and PyInstaller license notices under `licenses`; native Sleuth Kit notices remain in its retained distribution directory. Tcl/Tk license terms accompany the bundled runtime. The monochrome app icon is drawn by this project's own code. No downloaded artwork is included.
+
+Expanded classifier development also uses official Python 3.13.5 embeddable files (Python license retained), Microsoft Sysinternals Coreinfo (EULA retained), SQLite tools (publisher checksum recorded), libpng PNGsuite controls (Willem van Schaik/Glenn Randers-Pehrson permission notice retained), and libjpeg-turbo reference JPEGs (LICENSE.md retained). Source URLs, pinned commits, sizes and SHA-256 values are locked in `scripts/data/expanded-training-sources.json`. Downloaded executable controls were never executed. These files are study data, not redistributed application dependencies. The portable app includes the trained JSON model and evaluation documentation, not these control executables or the downloaded disk images.
